@@ -22,7 +22,7 @@ Firebase Cloud Messaging[ (FCM)](https://firebase.google.com/docs/cloud-messagin
 	     } 
      }
 
-`'應用程式層級的 build.gradle (`<專案>/<應用程式模組>/build.gradle`)：'`
+`'應用程式層級的 build.gradle (<專案>/<應用程式模組>/build.gradle)：'`
 
     dependencies {
 	    // Add this line

@@ -60,12 +60,12 @@ Firebase Cloud Messaging[ (FCM)](https://firebase.google.com/docs/cloud-messagin
             }  
         }  
     }
-App有分為在前景或是背景，當App在前景時，才會被呼叫;在背景的話，則交由系統處理通知。
+App有分為前景及背景。
+
 |App state  | Notification | Data | Both |
 |--|--|--|--|
 | Foreground |onMessageReceived  | onMessageReceived | onMessageReceived |
 | Background| System tray | onMessageReceived  | Notification: system tray Data: in extras of the intent.|
-
 > Edit the app manifest `'AndroidManifest.xml'`
   
 

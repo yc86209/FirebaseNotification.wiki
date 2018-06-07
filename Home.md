@@ -26,7 +26,7 @@ Firebase Cloud Messaging[ (FCM)](https://firebase.google.com/docs/cloud-messagin
 
     dependencies {
 	    // Add this line
-        compile ‘com.google.firebase:firebase-core:17.0.0’ 
+        implementation 'com.google.firebase:firebase-messaging:17.0.0' 
     } 
     … 
     // Add to the bottom of the file
@@ -89,4 +89,9 @@ App有分為前景及背景。
     android:name="com.google.firebase.messaging.default_notification_color"  
     android:resource="@color/colorAccent"  />
 # 結論
-其實不難，大概不到半小時就可以弄完，主要還是看需求是什麼，在經由Server發送相關Data。
+其實不難，
+大概不到半小時就可以弄完，
+主要還是看需求是什麼，
+在經由Server發送相關Data，
+其中icon除了api版本會不同之外，
+還會因不同廠牌及解析度不同而異。

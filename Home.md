@@ -1,5 +1,6 @@
 
-# Firebase notification with android 
+# Firebase notification with android
+![](https://github.com/yc86209/FirebaseNotification/blob/master/image/notification.jpg) 
 Firebase Cloud Messaging[ (FCM)](https://firebase.google.com/docs/cloud-messaging/) is a cross-platform messaging solution that lets you reliably deliver messages at no cost.
 
 因版本變動過於頻繁，故紀錄使用方法及相關資訊。
